@@ -1,7 +1,7 @@
 
 Film review website
 
-* Add a description 
+* Add a description of the film
 * Other users add their reviews about that film
 * Pages about actors and directors
 * Would link to all the films they had appeared in or made
