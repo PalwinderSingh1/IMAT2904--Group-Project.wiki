@@ -1,6 +1,17 @@
-Welcome to the IMAT2904--Group-Project wiki!
-MVC Project.
-in this project it was a group work and we divided the task and personaly i was i did the following task;
-1 Use case diageam
-2 Sequence diagram
-3 Entity Relationship diagram
+I am responsible for the following functions:
+
+Adding a Home/Genre/Film to the website
+
+Creating following Models:
+
+* Film
+* Genre
+* FilmContext
+* GenreContext
+* FilmDataIniatialiser 
+
+Creating following Controllers:
+
+* Film
+* Genre
+* Home
